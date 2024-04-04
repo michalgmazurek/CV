@@ -15,11 +15,12 @@
 .consent {
   font-size: 10px;
   line-height: 13px;
-  padding-bottom: 40px;
-  padding-top: 40px;
+  padding-bottom: 36px;
+  padding-top: 36px;
 
   @media print {
-    margin-top: 44px;
+    margin-top: 14mm;
+    margin-right: 10mm;
   }
 }
 </style>

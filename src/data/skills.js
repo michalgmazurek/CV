@@ -1,15 +1,31 @@
 export const SKILLS = [
   {
-    id: 19,
-    text: 'JS (ES6)',
+    id: 23,
+    text: 'JS',
   },
   {
-    id: 18,
+    id: 22,
     text: 'TypeScript',
   },
   {
+    id: 21,
+    text: 'Vue3',
+  },
+  {
+    id: 20,
+    text: 'nuxt',
+  },
+  {
+    id: 19,
+    text: 'pinia',
+  },
+  {
+    id: 18,
+    text: 'Vue2',
+  },
+  {
     id: 17,
-    text: 'Vue',
+    text: 'Vuetify',
   },
   {
     id: 16,

@@ -33,7 +33,7 @@
       </li>
     </ul>
     <div class="print-button__container">
-      <button type="button" class="print-button" @click="print">
+      <button type="button" class="print-button" @click="printResume">
         Print
       </button>
     </div>
@@ -49,6 +49,10 @@ const props = defineProps({
     required: true,
   },
 });
+
+function printResume() {
+  window.print();
+}
 
 const linkedinLink = computed(
   () => `https://www.${props.generalInformationItem?.linkedin}`

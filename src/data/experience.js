@@ -1,6 +1,20 @@
 export const EXPERIENCE = [
   {
     id: 9,
+    companyName: 'Devire',
+    position: '',
+    startDate: 'Sep 2023',
+    endDate: 'till now',
+    responsibilities: [
+      {
+        id: 1,
+        point: 'Developing software for multiple clients (Vue3, nuxt3, pinia, Vite, Vue2, Vuex, SCSS, Rest)',
+      },
+    ],
+  },
+
+  {
+    id: 8,
     companyName: 'Freelance',
     position: '',
     startDate: 'Jul 2020',
@@ -14,7 +28,7 @@ export const EXPERIENCE = [
   },
 
   {
-    id: 8,
+    id: 7,
     companyName: '1010 Data',
     position: 'Senior Front-end Developer',
     startDate: 'Jul 2021',
@@ -36,7 +50,7 @@ export const EXPERIENCE = [
   },
 
   {
-    id: 7,
+    id: 6,
     companyName: 'Docplanner (ZnanyLekarz.pl)',
     position: 'Front-end Developer',
     startDate: 'Mar 2019',
@@ -82,7 +96,7 @@ export const EXPERIENCE = [
   },
 
   {
-    id: 6,
+    id: 5,
     companyName: 'Bonnier Business Polska (Puls Biznesu)',
     position: 'Front-end Developer',
     startDate: 'Aug 2018',
@@ -100,33 +114,25 @@ export const EXPERIENCE = [
   },
 
   {
-    id: 5,
+    id: 4,
     companyName: 'DaWanda',
     position: 'Front-end Developer',
     startDate: 'Feb 2018',
     endDate: 'Aug 2018',
     responsibilities: [
       {
-        id: 4,
+        id: 2,
         point: 'Developing new functionalities for the webpage (React, Redux, Sagas, CSS)',
       },
       {
-        id: 3,
-        point: 'Cooperation with german team - part of a team implementing most urgent features on DaWanda',
-      },
-      {
-        id: 2,
-        point: 'Rewriting existing code into modern and efficient React components, and its implementation in ruby code',
-      },
-      {
         id: 1,
-        point: 'Individual project of implementation new search-bar feature with complex autosuggest (React, Redux, HTML, CSS)',
+        point: 'Rewriting existing code into modern and efficient React components, and its implementation in ruby code',
       },
     ],
   },
 
   {
-    id: 4,
+    id: 3,
     companyName: 'Coders Lab',
     position: 'Junior Front-end Developer',
     startDate: 'May 2017',
@@ -144,7 +150,7 @@ export const EXPERIENCE = [
   },
 
   {
-    id: 3,
+    id: 2,
     companyName: 'Coders Lab',
     position: 'Recruiter',
     startDate: 'Apr 2016',
@@ -153,20 +159,11 @@ export const EXPERIENCE = [
   },
 
   {
-    id: 2,
-    companyName: 'Mizrach Search',
-    position: 'Researcher',
-    startDate: 'Nov 2014',
-    endDate: 'May 2015',
-    responsibilities: [],
-  },
-
-  {
     id: 1,
-    companyName: 'Kienbaum Executive Consultants',
+    companyName: 'Kienbaum Executive Consultants, Mizrach Search',
     position: 'Research Analyst',
     startDate: 'Nov 2010',
-    endDate: 'Nov 2014',
+    endDate: 'May 2015',
     responsibilities: [],
   },
 ];

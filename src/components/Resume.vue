@@ -20,18 +20,18 @@ import { computed } from 'vue';
 
 import { EDUCATION } from '../data/education';
 import { EXPERIENCE } from '../data/experience';
-import { SKILLS } from '../data/skills';
-import { LANGUAGES } from '../data/languages';
-import { HOBBIES } from '../data/hobbies';
 import { GENERAL_INFORMATION } from '../data/generalInfo';
-import ContactInfo from './ContactInfo';
-import Name from './Name';
-import Experience from './Experience';
-import Education from './Education';
-import Skills from './Skills';
-import Languages from './Languages';
-import Hobbies from './Hobbies';
+import { HOBBIES } from '../data/hobbies';
+import { LANGUAGES } from '../data/languages';
+import { SKILLS } from '../data/skills';
 import Consent from './Consent';
+import ContactInfo from './ContactInfo';
+import Education from './Education';
+import Experience from './Experience';
+import Hobbies from './Hobbies';
+import Languages from './Languages';
+import Name from './Name';
+import Skills from './Skills';
 
 const educationItems = computed(() => EDUCATION);
 const experienceItems = computed(() => EXPERIENCE);
@@ -41,23 +41,27 @@ const languagesItems = computed(() => LANGUAGES);
 const generalInformationItem = computed(() => GENERAL_INFORMATION);
 </script>
 
-<style scoped lang="scss">
+<style lang="scss">
 .page {
   width: 210mm;
-  margin-left: auto;
-  margin-right: auto;
-  margin-top: 30px;
+  margin: 10mm auto;
   print-color-adjust: exact;
   -webkit-print-color-adjust: exact;
+  position: relative;
+  page-break-inside: always;
 
   @media print {
-    margin-bottom: 0;
-    margin-top: 0;
+    // position: relative;
+    // display:table;
+    // table-layout:fixed;
+    // height:auto;
+    // margin: 25mm !important;
+    margin: 10mm;
   }
 }
 
 .container {
-  margin-left: 30px;
-  margin-right: 30px;
+  margin-left: 36px;
+  margin-right: 36px;
 }
 </style>
