@@ -1,36 +1,31 @@
 export const EXPERIENCE = [
   {
     id: 9,
-    companyName: 'Devire',
-    position: '',
-    startDate: 'Sep 2023',
-    endDate: 'till now',
-    responsibilities: [
-      {
-        id: 1,
-        point: 'Developing software for multiple clients (Vue3, nuxt3, pinia, Vite, Vue2, Vuex, SCSS, Rest)',
-      },
-    ],
-  },
-
-  {
-    id: 8,
     companyName: 'Freelance',
     position: '',
     startDate: 'Jul 2020',
     endDate: 'till now',
     responsibilities: [
       {
-        id: 1,
-        point: 'Developing software as a Freelancer/International Contractor',
+        id: 3,
+        point: 'Developing software as for multiple clients (Vue3, nuxt3, pinia, Vite, Vue2, Vuex, SCSS, CSS, Angular, React)',
       },
+      {
+        id: 2,
+        point: 'Front-end Contractor',
+      },
+      {
+        id: 1,
+        point: 'Advising the management (i.e. a company creating a mobile application for monitoring patient health)',
+      },
+
     ],
   },
 
   {
     id: 7,
     companyName: '1010 Data',
-    position: 'Senior Front-end Developer',
+    position: 'Senior Front-end Developer (Contractor)',
     startDate: 'Jul 2021',
     endDate: 'Jul 2023',
     responsibilities: [

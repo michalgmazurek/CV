@@ -5,6 +5,10 @@ export const LANGUAGES = [
   },
   {
     id: 1,
-    text: 'German   (B1)',
+    text: 'German   (A2)',
+  },
+  {
+    id: 1,
+    text: 'Polish   (Native)',
   },
 ];

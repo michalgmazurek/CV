@@ -5,11 +5,11 @@ export const HOBBIES = [
   },
   {
     id: 5,
-    text: 'Brain teasers',
+    text: 'Golf',
   },
   {
     id: 4,
-    text: 'Paintball',
+    text: 'Brain teasers',
   },
   {
     id: 3,
