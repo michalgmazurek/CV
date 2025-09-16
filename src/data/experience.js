@@ -12,11 +12,11 @@ export const EXPERIENCE = [
       },
       {
         id: 4,
-        point: 'Rewriting outdated applications into modern solutions using cutting-edge technologies, with ongoing support and new functionality development.',
+        point: 'Rewriting outdated applications into modern solutions using cutting-edge technologies, with ongoing support and new functionality development',
       },
       {
         id: 3,
-        point: 'Promoting coding standards and setting up a linting environment.',
+        point: 'Promoting coding standards and setting up a linting environment',
       },
       {
         id: 2,
