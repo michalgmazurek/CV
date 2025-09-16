@@ -13,7 +13,7 @@ export const HOBBIES = [
   },
   {
     id: 3,
-    text: 'Snowboarding',
+    text: 'Motorcycles',
   },
   {
     id: 2,

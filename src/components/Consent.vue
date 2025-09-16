@@ -19,7 +19,7 @@
   padding-top: 36px;
 
   @media print {
-    margin-top: 84mm;
+    margin-top: 28mm;
     margin-right: 10mm;
   }
 }

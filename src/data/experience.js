@@ -1,6 +1,35 @@
 export const EXPERIENCE = [
   {
     id: 9,
+    companyName: 'FRU.pl',
+    position: 'Senior Front-end Developer',
+    startDate: 'Feb 2024',
+    endDate: 'till now',
+    responsibilities: [
+      {
+        id: 5,
+        point: 'Developing reliable, modern, reusable and safe software (TypeScript, Vue3, nuxt3, nuxt4, pinia, Vite, Vuex, SCSS, CSS)',
+      },
+      {
+        id: 4,
+        point: 'Rewriting outdated applications into modern solutions using cutting-edge technologies, with ongoing support and new functionality development.',
+      },
+      {
+        id: 3,
+        point: 'Promoting coding standards and setting up a linting environment.',
+      },
+      {
+        id: 2,
+        point: 'Advisory and support for business decision-making',
+      },
+      {
+        id: 1,
+        point: 'Creating environment setup and documentation with Storybook',
+      },
+    ],
+  },
+  {
+    id: 8,
     companyName: 'Freelance',
     position: '',
     startDate: 'Jul 2020',
@@ -21,7 +50,6 @@ export const EXPERIENCE = [
 
     ],
   },
-
   {
     id: 7,
     companyName: '1010 Data',
