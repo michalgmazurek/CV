@@ -1,7 +1,7 @@
 export const SKILLS = [
   {
     id: 24,
-    text: 'JS',
+    text: 'JavaScript',
   },
   {
     id: 23,
@@ -9,23 +9,23 @@ export const SKILLS = [
   },
   {
     id: 22,
-    text: 'Vue3',
+    text: 'Vue 3',
   },
   {
     id: 21,
-    text: 'nuxt',
+    text: 'Nuxt',
   },
   {
     id: 20,
-    text: 'pinia',
+    text: 'Pinia',
   },
   {
     id: 19,
-    text: 'Accesibility',
+    text: 'Accessibility',
   },
   {
     id: 18,
-    text: 'Vue2',
+    text: 'Vue 2',
   },
   {
     id: 17,
@@ -49,50 +49,50 @@ export const SKILLS = [
   },
   {
     id: 12,
-    text: 'Angular 2-6',
+    text: 'REST API',
   },
   {
     id: 11,
-    text: 'jQuery',
-  },
-  {
-    id: 10,
-    text: 'Ajax',
-  },
-  {
-    id: 9,
-    text: 'Rest',
-  },
-  {
-    id: 8,
     text: 'GraphQL',
   },
   {
-    id: 7,
+    id: 10,
     text: 'Jest',
   },
   {
-    id: 6,
+    id: 9,
+    text: 'Vite',
+  },
+  {
+    id: 8,
     text: 'Webpack',
   },
   {
-    id: 5,
+    id: 7,
     text: 'Docker',
   },
   {
-    id: 4,
+    id: 6,
     text: 'HTML',
   },
   {
-    id: 3,
+    id: 5,
     text: 'CSS',
   },
   {
-    id: 2,
+    id: 4,
     text: 'SCSS',
   },
   {
+    id: 3,
+    text: 'CI/CD',
+  },
+  {
+    id: 2,
+    text: 'Git',
+  },
+  {
     id: 1,
-    text: 'Bootstrap',
+    text: 'AI tools',
   },
 ];

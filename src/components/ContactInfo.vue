@@ -74,7 +74,7 @@ const githubLink = computed(
 .photo {
   width: 150px;
   border-radius: 50%;
-  margin: 20px 20px 20px 0;
+  margin: 12px 20px 12px 0;
 }
 
 .contact {

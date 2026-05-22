@@ -1,11 +1,11 @@
 <template>
   <article>
-    <h2>education</h2>
+    <h2>Education</h2>
     <EducationItem
       v-for="educationItem in educationItems"
-      :key="`experience-${educationItem.id}`"
-      :company-name="educationItem.companyName"
-      :position="educationItem.position"
+      :key="`education-${educationItem.id}`"
+      :institution="educationItem.institution"
+      :degree="educationItem.degree"
       :start-date="educationItem.startDate"
       :end-date="educationItem.endDate"
     />

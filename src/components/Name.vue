@@ -5,7 +5,7 @@
       &nbsp;
       {{ generalInformationItem.surname }}
     </h1>
-    <h2 class="heder-position">
+    <h2 class="header-position">
       {{ generalInformationItem.position }}
     </h2>
   </article>
@@ -21,10 +21,11 @@ defineProps({
 </script>
 
 <style lang="scss" scoped>
-heder-position {
+.header-position {
   font-size: 15px;
-  margin-bottom: 20px;
+  margin-bottom: 8px;
   line-height: 20px;
   margin-top: 0;
+  padding-bottom: 0;
 }
 </style>

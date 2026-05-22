@@ -1,14 +1,14 @@
 <template>
   <div class="point">
     <h3>
-      {{ companyName }}
+      {{ institution }}
     </h3>
     <h4>
-      {{ position }}
+      {{ degree }}
     </h4>
     <p class="text">
       <span class="fa fa-calendar" aria-hidden="true">
-        {{ startDate }} - {{ endDate }}
+        {{ formatDate(startDate) }} - {{ formatDate(endDate) }}
       </span>
     </p>
   </div>
@@ -16,11 +16,11 @@
 
 <script setup>
 defineProps({
-  companyName: {
+  institution: {
     type: String,
     required: true,
   },
-  position: {
+  degree: {
     type: String,
     required: true,
   },
@@ -33,4 +33,28 @@ defineProps({
     required: true,
   },
 });
+
+const MONTHS = [
+  'Jan',
+  'Feb',
+  'Mar',
+  'Apr',
+  'May',
+  'Jun',
+  'Jul',
+  'Aug',
+  'Sep',
+  'Oct',
+  'Nov',
+  'Dec',
+];
+
+function formatDate(dateStr) {
+  const [
+    year,
+    month,
+  ] = dateStr.split('-');
+
+  return `${MONTHS[parseInt(month, 10) - 1]} ${year}`;
+}
 </script>

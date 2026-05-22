@@ -1,25 +1,25 @@
 export const EDUCATION = [
   {
     id: 3,
-    companyName: 'Coders Lab',
-    position: 'Become Front-end Developer',
-    startDate: 'Sep 2016',
-    endDate: 'Apr 2017',
+    institution: 'Coders Lab',
+    degree: 'Frontend Development Bootcamp',
+    startDate: '2016-09',
+    endDate: '2017-04',
   },
 
   {
     id: 2,
-    companyName: 'Warsaw School of Economics',
-    position: 'Master of Arts - International Economics',
-    startDate: 'Oct 2013',
-    endDate: 'May 2016',
+    institution: 'Warsaw School of Economics (SGH)',
+    degree: 'Master of Arts - International Economics',
+    startDate: '2013-10',
+    endDate: '2016-05',
   },
 
   {
     id: 1,
-    companyName: 'University of Warsaw',
-    position: 'Bachelor - Business Administration and Management',
-    startDate: 'Oct 2010',
-    endDate: 'Jun 2013',
+    institution: 'University of Warsaw',
+    degree: 'Bachelor - Business Administration and Management',
+    startDate: '2010-10',
+    endDate: '2013-06',
   },
 ];

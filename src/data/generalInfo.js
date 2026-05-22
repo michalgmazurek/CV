@@ -1,7 +1,7 @@
 export const GENERAL_INFORMATION = {
-  name: 'Michał',
+  name: 'Michal',
   surname: 'Mazurek',
-  position: 'Senior Front-end Developer',
+  position: 'Senior Frontend Engineer',
   telephone: '+48 790 613 813',
   email: 'michalgmazurek@gmail.com',
   github: 'github.com/michalgmazurek',

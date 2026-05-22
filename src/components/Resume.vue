@@ -4,6 +4,7 @@
       <div class="container">
         <ContactInfo :general-information-item="generalInformationItem" />
         <Name :general-information-item="generalInformationItem" />
+        <Summary :summary-text="summaryText" />
         <Experience :experience-items="experienceItems" />
         <Education :education-items="educationItems" />
         <Skills :skills-items="skillsItems" />
@@ -24,6 +25,7 @@ import { GENERAL_INFORMATION } from '../data/generalInfo';
 import { HOBBIES } from '../data/hobbies';
 import { LANGUAGES } from '../data/languages';
 import { SKILLS } from '../data/skills';
+import { SUMMARY } from '../data/summary';
 import Consent from './Consent';
 import ContactInfo from './ContactInfo';
 import Education from './Education';
@@ -32,6 +34,7 @@ import Hobbies from './Hobbies';
 import Languages from './Languages';
 import Name from './Name';
 import Skills from './Skills';
+import Summary from './Summary';
 
 const educationItems = computed(() => EDUCATION);
 const experienceItems = computed(() => EXPERIENCE);
@@ -39,6 +42,7 @@ const hobbiesItems = computed(() => HOBBIES);
 const skillsItems = computed(() => SKILLS);
 const languagesItems = computed(() => LANGUAGES);
 const generalInformationItem = computed(() => GENERAL_INFORMATION);
+const summaryText = computed(() => SUMMARY);
 </script>
 
 <style lang="scss">
@@ -51,11 +55,6 @@ const generalInformationItem = computed(() => GENERAL_INFORMATION);
   page-break-inside: always;
 
   @media print {
-    // position: relative;
-    // display:table;
-    // table-layout:fixed;
-    // height:auto;
-    // margin: 25mm !important;
     margin: 10mm;
   }
 }

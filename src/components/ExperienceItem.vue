@@ -8,19 +8,27 @@
     </h4>
     <p class="text">
       <span class="fa fa-calendar" aria-hidden="true">
-        {{ startDate }} - {{ endDate }}
+        {{ formatDate(startDate) }} - {{ endDate ? formatDate(endDate) : 'Present' }}
       </span>
     </p>
-    <Responsibilities
-      :company-name="companyName"
-      :responsibilities="responsibilities"
-    />
+    <p
+      v-if="stack.length"
+      class="stack-text"
+    >
+      {{ stack.join(' · ') }}
+    </p>
+    <ul v-if="achievements.length">
+      <li
+        v-for="(achievement, index) in achievements"
+        :key="`${companyName}-achievement-${index}`"
+      >
+        {{ achievement }}
+      </li>
+    </ul>
   </div>
 </template>
 
 <script setup>
-import Responsibilities from './Responsibilities';
-
 defineProps({
   companyName: {
     type: String,
@@ -36,11 +44,48 @@ defineProps({
   },
   endDate: {
     type: String,
-    required: true,
+    default: null,
   },
-  responsibilities: {
+  stack: {
     type: Array,
-    required: true,
+    default: () => [],
+  },
+  achievements: {
+    type: Array,
+    default: () => [],
   },
 });
+
+const MONTHS = [
+  'Jan',
+  'Feb',
+  'Mar',
+  'Apr',
+  'May',
+  'Jun',
+  'Jul',
+  'Aug',
+  'Sep',
+  'Oct',
+  'Nov',
+  'Dec',
+];
+
+function formatDate(dateStr) {
+  const [
+    year,
+    month,
+  ] = dateStr.split('-');
+
+  return `${MONTHS[parseInt(month, 10) - 1]} ${year}`;
+}
 </script>
+
+<style scoped lang="scss">
+.stack-text {
+  font-size: 11px;
+  color: #888;
+  margin-top: 4px;
+  line-height: 16px;
+}
+</style>
