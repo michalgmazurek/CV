@@ -1,6 +1,6 @@
 <template>
   <article>
-    <h2>Summary</h2>
+    <h2>{{ title }}</h2>
     <p class="text">
       {{ summaryText }}
     </p>
@@ -12,6 +12,10 @@ defineProps({
   summaryText: {
     type: String,
     required: true,
+  },
+  title: {
+    type: String,
+    default: 'Summary',
   },
 });
 </script>

@@ -20,12 +20,6 @@
         </a>
       </li>
       <li class="text">
-        <span class="fa fa-github" aria-hidden="true" />
-        <a :href="githubLink" target="_blank">
-          {{ generalInformationItem.github }}
-        </a>
-      </li>
-      <li class="text">
         <span class="fa fa-linkedin" aria-hidden="true" />
         <a :href="linkedinLink" target="_blank">
           {{ generalInformationItem.linkedin }}
@@ -58,9 +52,6 @@ const linkedinLink = computed(
   () => `https://www.${props.generalInformationItem?.linkedin}`
 );
 const mailto = computed(() => `mailto:${props.generalInformationItem?.email}`);
-const githubLink = computed(
-  () => `https://${props.generalInformationItem?.github}`
-);
 </script>
 
 <style scoped lang="scss">

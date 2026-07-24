@@ -20,19 +20,20 @@ const tagClass = computed(() => (props.wider ? 'tag tag--wider' : 'tag'));
 
 <style lang="scss" scoped>
 .tag {
-  width: 100px;
-  height: 30px;
-  border-radius: 10px;
+  padding: 0 12px;
+  height: 26px;
+  border-radius: 8px;
   text-align: center;
-  line-height: 30px;
+  line-height: 26px;
   font-weight: 600;
-  font-size: 13px;
+  font-size: 11px;
   background-color: #eeeeee;
-  margin: 8px;
+  margin: 4px;
   display: block;
+  white-space: nowrap;
 
   &--wider {
-    width: 150px;
+    padding: 0 20px;
   }
 }
 </style>

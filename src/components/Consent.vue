@@ -1,15 +1,25 @@
 <template>
   <div>
     <p class="consent">
-      I grant my consent to process my personal data included in the offer of
-      employment for the purposes required in the process of recruitment,
-      according to the Personal data Protection Act from 29.08.1997." <br />
-      "Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb procesu
-      rekrutacji (zgodnie z ustawą o ochronie danych osobowych z dnia 29.08.1997
-      Dz.U. z 2002 r. Nr 101, pozycja 926 z późn.zm.)"
+      I agree to the processing of personal data provided in this document for
+      realising the recruitment process pursuant to the Personal Data Protection
+      Act of 10 May 2018 (Journal of Laws 2018, item 1000) and in agreement with
+      Regulation (EU) 2016/679 of the European Parliament and of the Council of
+      27 April 2016 on the protection of natural persons with regard to the
+      processing of personal data and on the free movement of such data, and
+      repealing Directive 95/46/EC (General Data Protection Regulation).
     </p>
   </div>
 </template>
+
+<script setup>
+defineProps({
+  printMarginTop: {
+    type: Number,
+    default: 80,
+  },
+});
+</script>
 
 <style scoped lang="scss">
 .consent {
@@ -19,7 +29,9 @@
   padding-top: 36px;
 
   @media print {
-    margin-top: 80px;
+    margin-top: v-bind("printMarginTop + 'px'");
+    padding-top: 4px;
+    padding-bottom: 0;
   }
 }
 </style>

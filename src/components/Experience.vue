@@ -1,6 +1,6 @@
 <template>
   <article>
-    <h2>Experience</h2>
+    <h2>{{ title }}</h2>
     <ExperienceItem
       v-for="experienceItem in experienceItems"
       :key="`experience-${experienceItem.id}`"
@@ -21,6 +21,10 @@ defineProps({
   experienceItems: {
     type: Array,
     required: true,
+  },
+  title: {
+    type: String,
+    default: 'Experience',
   },
 });
 </script>

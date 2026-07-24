@@ -2,60 +2,105 @@
   <div>
     <section class="page">
       <div class="container">
-        <ContactInfo :general-information-item="generalInformationItem" />
-        <Name :general-information-item="generalInformationItem" />
-        <Summary :summary-text="summaryText" />
-        <Experience :experience-items="experienceItems" />
-        <Education :education-items="educationItems" />
-        <Skills :skills-items="skillsItems" />
-        <Languages :languages-items="languagesItems" />
-        <Hobbies :hobbies-items="hobbiesItems" />
-        <Consent />
+        <VersionSelector
+          :versions="versions"
+          :active-id="activeVersionId"
+          @select="activeVersionId = $event"
+        />
+        <ContactInfo :general-information-item="currentVersion.generalInfo" />
+        <Name :general-information-item="currentVersion.generalInfo" />
+        <Summary
+          :summary-text="currentVersion.summary"
+          :title="currentVersion.summaryTitle"
+        />
+        <CoreCompetencies
+          v-if="currentVersion.coreCompetencies"
+          :competencies="currentVersion.coreCompetencies"
+        />
+        <AiExperience
+          v-if="currentVersion.aiExperience"
+          :title="currentVersion.aiExperienceTitle"
+          :intro="currentVersion.aiExperience.intro"
+          :points="currentVersion.aiExperience.points"
+        />
+        <Experience
+          :experience-items="currentVersion.experience"
+          :title="currentVersion.experienceTitle"
+        />
+        <FeaturedProjects
+          v-if="currentVersion.projects"
+          :projects="currentVersion.projects"
+          :title="currentVersion.projectsTitle"
+        />
+        <TechnicalSkills
+          v-if="currentVersion.skillGroups"
+          :groups="currentVersion.skillGroups"
+        />
+        <Education :education-items="currentVersion.education" />
+        <Skills
+          v-if="!currentVersion.skillGroups"
+          :skills-items="currentVersion.skills"
+        />
+        <Languages :languages-items="currentVersion.languages" />
+        <Hobbies
+          v-if="currentVersion.hobbies && currentVersion.hobbies.length"
+          :hobbies-items="currentVersion.hobbies"
+        />
+        <Consent :print-margin-top="currentVersion.consentPrintMarginTop" />
       </div>
     </section>
   </div>
 </template>
 
 <script setup>
-import { computed } from 'vue';
+import {
+  computed,
+  ref,
+} from 'vue';
 
-import { EDUCATION } from '../data/education';
-import { EXPERIENCE } from '../data/experience';
-import { GENERAL_INFORMATION } from '../data/generalInfo';
-import { HOBBIES } from '../data/hobbies';
-import { LANGUAGES } from '../data/languages';
-import { SKILLS } from '../data/skills';
-import { SUMMARY } from '../data/summary';
+import {
+  CV_VERSIONS,
+  DEFAULT_VERSION_ID,
+} from '../data/versions';
+import AiExperience from './AiExperience';
 import Consent from './Consent';
 import ContactInfo from './ContactInfo';
+import CoreCompetencies from './CoreCompetencies';
 import Education from './Education';
 import Experience from './Experience';
+import FeaturedProjects from './FeaturedProjects';
 import Hobbies from './Hobbies';
 import Languages from './Languages';
 import Name from './Name';
 import Skills from './Skills';
 import Summary from './Summary';
+import TechnicalSkills from './TechnicalSkills';
+import VersionSelector from './VersionSelector';
 
-const educationItems = computed(() => EDUCATION);
-const experienceItems = computed(() => EXPERIENCE);
-const hobbiesItems = computed(() => HOBBIES);
-const skillsItems = computed(() => SKILLS);
-const languagesItems = computed(() => LANGUAGES);
-const generalInformationItem = computed(() => GENERAL_INFORMATION);
-const summaryText = computed(() => SUMMARY);
+const versions = CV_VERSIONS;
+const activeVersionId = ref(DEFAULT_VERSION_ID);
+
+const currentVersion = computed(
+  () => versions.find(v => v.id === activeVersionId.value) || versions[0]
+);
 </script>
 
 <style lang="scss">
+@page {
+  size: A4;
+  margin: 10mm;
+}
+
 .page {
   width: 210mm;
   margin: 10mm auto;
   print-color-adjust: exact;
   -webkit-print-color-adjust: exact;
   position: relative;
-  page-break-inside: always;
 
   @media print {
-    margin: 10mm;
+    width: auto;
+    margin: 0;
   }
 }
 

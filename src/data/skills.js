@@ -1,54 +1,42 @@
 export const SKILLS = [
   {
-    id: 24,
-    text: 'JavaScript',
-  },
-  {
-    id: 23,
-    text: 'TypeScript',
-  },
-  {
-    id: 22,
+    id: 1,
     text: 'Vue 3',
   },
   {
-    id: 21,
+    id: 2,
     text: 'Nuxt',
   },
   {
-    id: 20,
-    text: 'Pinia',
-  },
-  {
-    id: 19,
-    text: 'Accessibility',
-  },
-  {
-    id: 18,
-    text: 'Vue 2',
-  },
-  {
-    id: 17,
-    text: 'Vuetify',
-  },
-  {
-    id: 16,
-    text: 'Vuex',
-  },
-  {
-    id: 15,
-    text: 'XState',
-  },
-  {
-    id: 14,
+    id: 3,
     text: 'React',
   },
   {
-    id: 13,
+    id: 4,
+    text: 'TypeScript',
+  },
+  {
+    id: 5,
+    text: 'JavaScript',
+  },
+  {
+    id: 6,
+    text: 'Pinia',
+  },
+  {
+    id: 7,
+    text: 'Vuex',
+  },
+  {
+    id: 8,
     text: 'Redux',
   },
   {
-    id: 12,
+    id: 9,
+    text: 'XState',
+  },
+  {
+    id: 10,
     text: 'REST API',
   },
   {
@@ -56,43 +44,35 @@ export const SKILLS = [
     text: 'GraphQL',
   },
   {
-    id: 10,
+    id: 12,
+    text: 'WebSockets',
+  },
+  {
+    id: 13,
     text: 'Jest',
   },
   {
-    id: 9,
+    id: 14,
+    text: 'Accessibility',
+  },
+  {
+    id: 15,
     text: 'Vite',
   },
   {
-    id: 8,
+    id: 16,
     text: 'Webpack',
   },
   {
-    id: 7,
+    id: 17,
     text: 'Docker',
   },
   {
-    id: 6,
-    text: 'HTML',
-  },
-  {
-    id: 5,
-    text: 'CSS',
-  },
-  {
-    id: 4,
-    text: 'SCSS',
-  },
-  {
-    id: 3,
+    id: 18,
     text: 'CI/CD',
   },
   {
-    id: 2,
+    id: 19,
     text: 'Git',
-  },
-  {
-    id: 1,
-    text: 'AI tools',
   },
 ];
