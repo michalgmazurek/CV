@@ -3,6 +3,7 @@
     <section class="page">
       <div class="container">
         <VersionSelector
+          v-if="versions.length > 1"
           :versions="versions"
           :active-id="activeVersionId"
           @select="activeVersionId = $event"
