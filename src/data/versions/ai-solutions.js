@@ -26,7 +26,7 @@ export default {
 
   summaryTitle: 'Professional Summary',
   summary:
-    'Software engineer with nearly ten years of commercial experience. Most of that time I built and modernized web applications in TypeScript, Vue and Nuxt, for product companies and for clients abroad.\n\nFor the last few years I have used AI tools in my daily engineering work, and AI is now my main focus. I currently work with the management of a company to find problems that AI can help with, then design and build the tools myself, from the first prototype to an MVP.\n\nI usually own the whole path from the first conversation with the business to working software. I pick the approach, write the code and show results early, so the business can decide what to keep.',
+    'Software engineer with nearly ten years of commercial experience. Most of my career has been spent building and modernizing web applications with TypeScript, Vue and Nuxt, working with product companies and international clients. In recent years, I\'ve also been using AI tools extensively in my engineering work. This has gradually become a bigger part of what I do. Today, I work directly with company leadership to identify problems where AI can make a real difference, then design and build solutions myself, from initial prototypes to working MVPs. I take ownership of the process from understanding the business need to delivering working software. I choose the technical approach, write the code and share early versions to get feedback and validate whether we\'re solving the right problem.',
 
   coreCompetencies: [
     'AI Solutions',
