@@ -12,26 +12,21 @@
   </div>
 </template>
 
-<script setup>
-defineProps({
-  printMarginTop: {
-    type: Number,
-    default: 80,
-  },
-});
-</script>
-
 <style scoped lang="scss">
 .consent {
   font-size: 10px;
   line-height: 13px;
+  margin: 0 36px;
   padding-bottom: 36px;
   padding-top: 36px;
 
   @media print {
-    margin-top: v-bind("printMarginTop + 'px'");
-    padding-top: 4px;
-    padding-bottom: 0;
+    position: fixed;
+    bottom: 0;
+    left: 36px;
+    right: 36px;
+    margin: 0;
+    padding: 0;
   }
 }
 </style>

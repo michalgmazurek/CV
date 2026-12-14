@@ -46,8 +46,8 @@
           v-if="currentVersion.hobbies && currentVersion.hobbies.length"
           :hobbies-items="currentVersion.hobbies"
         />
-        <Consent :print-margin-top="currentVersion.consentPrintMarginTop" />
       </div>
+      <Consent />
     </section>
   </div>
 </template>
@@ -107,5 +107,13 @@ const currentVersion = computed(
 .container {
   margin-left: 36px;
   margin-right: 36px;
+
+  @media print {
+    position: relative;
+    z-index: 1;
+    padding-bottom: 64px;
+    background: #fff;
+    background-clip: content-box;
+  }
 }
 </style>

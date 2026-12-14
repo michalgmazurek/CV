@@ -11,7 +11,7 @@ export default {
   },
 
   summary:
-    'Senior Vue.js Engineer with nine years of experience across Vue 2, Vue 3, Nuxt and the wider Vue ecosystem. A lot of my work involves frontend architecture and legacy-to-modern migrations, written in TypeScript. I care about code other engineers can pick up and change safely.',
+    'Senior Vue.js engineer with nearly ten years of experience with Vue 2, Vue 3 and Nuxt. Much of my work is frontend architecture and migrating legacy applications, in TypeScript. I write code that other engineers can easily understand and change.',
 
   skills: [
     {

@@ -5,7 +5,6 @@ export default {
 
   id: 'frontend-platform',
   name: 'Frontend Platform Engineer',
-  consentPrintMarginTop: 0,
 
   generalInfo: {
     ...defaultCV.generalInfo,
@@ -13,7 +12,7 @@ export default {
   },
 
   summary:
-    'Senior Frontend Engineer focused on frontend platforms: the standards, tooling and workflows that product teams build on. I work on legacy modernization, developer experience, and shared foundations that keep frontend work consistent across teams.',
+    'Senior frontend engineer working on frontend platforms, meaning the standards, tooling and workflows that product teams build on. I work on legacy modernization, developer experience and shared code used across teams.',
 
   skills: [
     {

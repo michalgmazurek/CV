@@ -86,5 +86,10 @@ article {
 @media print {
   h2 {
     padding: 6px 0 4px;
+    break-after: avoid;
+  }
+
+  article:has(> .tag-container) {
+    break-inside: avoid;
   }
 }

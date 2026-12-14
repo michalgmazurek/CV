@@ -1,3 +1,15 @@
+import {
+  aiSolutionsEngagement,
+  bonnier,
+  codersLabDeveloper,
+  codersLabRecruiter,
+  dawanda,
+  docplanner,
+  fru,
+  independentConsulting,
+  kienbaum,
+  tenTenData,
+} from '../experience';
 import defaultCV from './default';
 
 export default {
@@ -5,7 +17,7 @@ export default {
 
   id: 'ai-engineering',
   name: 'AI Software Engineer',
-  consentPrintMarginTop: 0,
+  hobbies: [],
 
   generalInfo: {
     ...defaultCV.generalInfo,
@@ -14,7 +26,7 @@ export default {
 
   summaryTitle: 'Professional Summary',
   summary:
-    'Senior Frontend Engineer with nine years of experience building and modernizing web applications with Vue, Nuxt and TypeScript. Most of my focus is software architecture, developer experience, and AI-assisted engineering: I use Claude Code to speed up repository analysis, code review, documentation and everyday work. Comfortable making architecture decisions, setting engineering standards, and building the tooling and workflows that help teams ship faster without dropping quality.',
+    'Senior Frontend Engineer with nearly ten years of experience building and modernizing web applications with Vue, Nuxt and TypeScript. My main areas are software architecture, developer experience and AI-assisted engineering. I use Claude Code for repository analysis, code review, documentation and everyday work. I make architecture decisions, set engineering standards and build tooling that helps the team deliver faster.',
 
   coreCompetencies: [
     'Frontend Architecture',
@@ -22,8 +34,8 @@ export default {
     'Developer Productivity',
     'Engineering Automation',
     'Technical Leadership',
-    'Modern TypeScript',
-    'Vue Ecosystem',
+    'TypeScript',
+    'Vue & Nuxt',
     'Software Architecture',
     'Developer Experience',
     'Product Thinking',
@@ -31,47 +43,48 @@ export default {
 
   aiExperience: {
     intro:
-      'AI-assisted engineering is already a core part of how I work. I use it to speed up real engineering work like code review, refactoring and documentation, not to replace the thinking behind it.',
+      'I use AI tools every day for code review, refactoring and documentation. Design decisions stay with me.',
     points: [
-      'Build AI-assisted workflows around Claude Code: custom commands, agents and skills for code review, refactoring and release automation',
-      'Build repository analysis tooling that derives engineering signals from codebases and git history',
-      'Maintain a portable set of engineering principles (architecture, review, execution) that keeps AI-assisted output consistent',
-      'Apply prompt engineering to software tasks: repository analysis, code review, refactoring and documentation',
-      'Use AI to speed up documentation, onboarding guides and technical writing',
-      'Automate repetitive engineering work, keeping architecture and quality decisions with people',
+      'Build Claude Code commands, agents and skills for code review, refactoring and release automation',
+      'Build tools that analyze codebases and Git history',
+      'Maintain a set of engineering guidelines for architecture, code review and delivery that I use with AI tools',
+      'Write prompts for repository analysis, code review, refactoring and documentation',
+      'Use AI to write documentation and onboarding guides faster',
+      'Automate repetitive engineering tasks',
     ],
   },
 
   experienceTitle: 'Professional Experience',
   experience: [
+    aiSolutionsEngagement,
     {
-      ...defaultCV.experience[0],
+      ...fru,
       achievements: [
         'Built and delivered frontend applications with Vue 3 and Nuxt',
-        'Worked on migrating legacy applications to a maintainable Nuxt architecture',
+        'Worked on migrating legacy applications to Nuxt',
         'Established coding standards, linting and review practices across the team',
-        'Introduced AI-assisted workflows (Claude Code) for code review, refactoring and documentation, which sped up delivery without hurting quality',
-        'Built developer tooling and automation to standardize workflows and improve developer experience',
+        'Introduced Claude Code for code review, refactoring and documentation',
+        'Built developer tooling and automation for common team workflows',
         'Advised business and product stakeholders on technical decisions',
         'Wrote developer onboarding and environment-setup documentation',
       ],
     },
     {
-      ...defaultCV.experience[1],
+      ...independentConsulting,
+      stack: [],
       achievements: [
-        'Delivered frontend applications for multiple international clients',
-        'Built production web applications across several stacks',
-        'Used AI-assisted engineering and automation to cut repetitive work across client projects',
+        'Built production web applications for international clients across several stacks',
+        'Used AI tools and automation to reduce repetitive work on client projects',
         'Advised startups on technical direction, including a healthcare patient-monitoring product',
       ],
     },
-    defaultCV.experience[2],
-    defaultCV.experience[3],
-    defaultCV.experience[4],
-    defaultCV.experience[5],
-    defaultCV.experience[6],
-    defaultCV.experience[7],
-    defaultCV.experience[8],
+    tenTenData,
+    docplanner,
+    bonnier,
+    dawanda,
+    codersLabDeveloper,
+    codersLabRecruiter,
+    kienbaum,
   ],
 
   skillGroups: [

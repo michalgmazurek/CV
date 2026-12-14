@@ -1,3 +1,15 @@
+import {
+  aiSolutionsEngagement,
+  bonnier,
+  codersLabDeveloper,
+  codersLabRecruiter,
+  dawanda,
+  docplanner,
+  fru,
+  independentConsulting,
+  kienbaum,
+  tenTenData,
+} from '../experience';
 import defaultCV from './default';
 
 export default {
@@ -5,7 +17,6 @@ export default {
 
   id: 'ai-enablement',
   name: 'AI Enablement Lead',
-  consentPrintMarginTop: 0,
 
   generalInfo: {
     ...defaultCV.generalInfo,
@@ -14,7 +25,7 @@ export default {
 
   summaryTitle: 'Professional Summary',
   summary:
-    'Senior software engineer with nine years of experience building and modernizing web applications with Vue, Nuxt and TypeScript. Most of my work is in architecture, developer productivity, and AI-assisted engineering. I like helping teams work better: setting technical standards, improving workflows, and using AI where it actually helps rather than everywhere. Comfortable making architecture and technical decisions, working with product and business stakeholders, and building the tooling, documentation, and internal knowledge systems that make good engineering repeatable.',
+    'Senior software engineer with nearly ten years of experience building and modernizing web applications with Vue, Nuxt and TypeScript. My work focuses on architecture, developer productivity and AI-assisted engineering. I set technical standards, improve team workflows and bring AI tools into the places where they save time. I also make architecture decisions, work with product and business stakeholders and write the documentation and tooling that new team members rely on.',
 
   coreCompetencies: [
     'AI Enablement',
@@ -32,42 +43,43 @@ export default {
   aiExperienceTitle: 'AI Enablement Experience',
   aiExperience: {
     intro:
-      'AI is already part of how I work and how I help teams work. I use it where it clearly pays off, and keep architecture and quality decisions with engineers.',
+      'I use AI tools in my own work and help teams adopt them. Architecture and quality decisions stay with engineers.',
     points: [
-      'Build AI-assisted workflows around Claude Code: custom commands, agents, and skills for code review, refactoring, and release automation',
-      'Write the engineering standards and playbooks that keep AI-assisted work consistent and reviewable',
-      'Use prompt engineering for real tasks: repository analysis, code review, refactoring, and documentation',
-      'Produce documentation and automation that shorten onboarding and cut repetitive work',
-      'Advise on practical AI adoption: what to automate, what to keep human, and how to tell whether it helped',
+      'Build Claude Code commands, agents and skills for code review, refactoring and release automation',
+      'Write engineering standards and playbooks for AI-assisted work',
+      'Use prompting for repository analysis, code review, refactoring and documentation',
+      'Write documentation and automation that shorten onboarding and reduce repetitive work',
+      'Advise teams on which tasks to automate with AI and which to keep manual',
     ],
   },
 
   experienceTitle: 'Professional Experience',
   experience: [
+    aiSolutionsEngagement,
     {
-      ...defaultCV.experience[0],
+      ...fru,
       achievements: [
         'Built and delivered frontend applications for a travel platform using Vue 3 and Nuxt',
-        'Worked on migrating legacy applications to Nuxt, and established coding standards, linting, and review practices across the team',
-        'Introduced AI-assisted workflows (Claude Code) and internal tooling for code review, refactoring, and documentation',
-        'Worked with product and business stakeholders on technical decisions, and wrote the onboarding documentation new engineers use',
+        'Worked on migrating legacy applications to Nuxt and set coding standards, linting and review practices for the team',
+        'Introduced Claude Code and internal tooling for code review, refactoring and documentation',
+        'Worked with product and business stakeholders on technical decisions and wrote onboarding documentation for new engineers',
       ],
     },
     {
-      ...defaultCV.experience[1],
+      ...independentConsulting,
       achievements: [
         'Built frontend applications for international clients across several stacks',
-        'Used AI-assisted engineering and automation to cut repetitive work on client projects',
+        'Used AI tools and automation to reduce repetitive work on client projects',
         'Advised startups on technical direction, including a healthcare patient-monitoring product',
       ],
     },
-    defaultCV.experience[2],
-    defaultCV.experience[3],
-    defaultCV.experience[4],
-    defaultCV.experience[5],
-    defaultCV.experience[6],
-    defaultCV.experience[7],
-    defaultCV.experience[8],
+    tenTenData,
+    docplanner,
+    bonnier,
+    dawanda,
+    codersLabDeveloper,
+    codersLabRecruiter,
+    kienbaum,
   ],
 
   projectsTitle: 'Featured Project',
@@ -75,13 +87,13 @@ export default {
     {
       id: 1,
       name: 'Merian: Engineering Intelligence Platform',
-      subtitle: 'Independent project: architecture, analysis engine, and product',
+      subtitle: 'Independent project, sole engineer',
       description:
-        'A platform that analyzes software repositories to show how a codebase is actually built and maintained. It reads Git history, code structure, and architecture, then derives metrics from that evidence. The analysis is deterministic: the same repository produces the same result, and nothing is generated by an LLM.',
+        'A platform that analyzes software repositories. It reads Git history, code structure and architecture and calculates metrics from them. The analysis is deterministic, so the same repository always gives the same result.',
       highlights: [
-        'Derives signals from code structure, Git history, architecture, and test coverage, across many repositories',
-        'Surfaces where a codebase is complex, hard to maintain, or slowing people down, in terms both engineers and managers can read',
-        'AI helps me build it, but it does not write the assessment, so results stay reproducible',
+        'Analyzes code structure, Git history, architecture and test coverage across many repositories',
+        'Shows which parts of a codebase are complex or hard to maintain, in a form both engineers and managers can read',
+        'I use AI tools to build it, but the analysis itself does not use AI',
       ],
       stack: [
         'Nuxt 4',
@@ -126,7 +138,7 @@ export default {
         'Software Architecture',
         'Design Systems',
         'Migration Strategy',
-        'Long-term Maintainability',
+        'Maintainability',
       ],
     },
     {
@@ -161,7 +173,6 @@ export default {
         'Developer Experience',
         'Engineering Standards',
         'Onboarding',
-        'Knowledge Systems',
       ],
     },
     {
@@ -178,7 +189,6 @@ export default {
       category: 'Documentation',
       items: [
         'Technical Documentation',
-        'AI-ready Documentation',
         'Engineering Playbooks',
       ],
     },

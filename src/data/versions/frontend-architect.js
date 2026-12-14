@@ -5,7 +5,6 @@ export default {
 
   id: 'frontend-architect',
   name: 'Frontend Architect',
-  consentPrintMarginTop: 0,
 
   generalInfo: {
     ...defaultCV.generalInfo,
@@ -13,7 +12,7 @@ export default {
   },
 
   summary:
-    'Frontend Architect focused on frontend systems, technical leadership and modernization. I work on architecture standards and migrations, and help teams work through large frontend changes without losing momentum.',
+    'Frontend architect working on frontend systems, technical leadership and modernization. I set architecture standards, plan migrations and help teams carry out large frontend changes.',
 
   skills: [
     {

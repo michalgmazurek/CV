@@ -1,8 +1,12 @@
 <template>
   <article>
     <h2>{{ title }}</h2>
-    <p class="text">
-      {{ summaryText }}
+    <p
+      v-for="(paragraph, index) in summaryText.split('\n\n')"
+      :key="`summary-${index}`"
+      class="text"
+    >
+      {{ paragraph }}
     </p>
   </article>
 </template>

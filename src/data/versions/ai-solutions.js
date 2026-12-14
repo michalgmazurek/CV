@@ -1,4 +1,15 @@
-import aiEnablement from './ai-enablement';
+import {
+  aiSolutionsEngagement,
+  bonnier,
+  codersLabDeveloper,
+  codersLabRecruiter,
+  dawanda,
+  docplanner,
+  fru,
+  independentConsulting,
+  kienbaum,
+  tenTenData,
+} from '../experience';
 import defaultCV from './default';
 
 export default {
@@ -6,7 +17,6 @@ export default {
 
   id: 'ai-solutions',
   name: 'AI Solutions Lead',
-  consentPrintMarginTop: 0,
   hobbies: [],
 
   generalInfo: {
@@ -16,93 +26,65 @@ export default {
 
   summaryTitle: 'Professional Summary',
   summary:
-    'AI Solutions Lead with nine years of experience building web applications with Vue, Nuxt and TypeScript. Most of my focus now is finding business problems where AI helps and building the solutions myself: AI-powered tools, workflows, prototypes and MVPs. Comfortable working directly with leadership and engineering, turning business requirements into working software, and using regular demos to decide what to develop further.',
+    'Software engineer with nearly ten years of commercial experience. Most of that time I built and modernized web applications in TypeScript, Vue and Nuxt, for product companies and for clients abroad.\n\nFor the last few years I have used AI tools in my daily engineering work, and AI is now my main focus. I currently work with the management of a company to find problems that AI can help with, then design and build the tools myself, from the first prototype to an MVP.\n\nI usually own the whole path from the first conversation with the business to working software. I pick the approach, write the code and show results early, so the business can decide what to keep.',
 
   coreCompetencies: [
     'AI Solutions',
-    'Business Problem Discovery',
-    'Prototyping & MVPs',
-    'AI-powered Applications',
+    'AI Engineering',
+    'AI Application Development',
+    'AI-assisted Software Development',
     'LLM Workflows',
+    'AI Agents',
+    'Business Analysis',
+    'Prototyping & MVPs',
     'Software Architecture',
+    'Product Development',
     'Stakeholder Collaboration',
-    'Product Thinking',
-    'Technical Leadership',
-    'Engineering Automation',
   ],
 
   experienceTitle: 'Professional Experience',
   experience: [
     {
-      id: 10,
-      companyName: 'Independent Consulting',
-      position: 'AI Solutions Lead (client engagement)',
-      employmentType: 'Contract',
-      location: 'Remote',
-      startDate: '2026-10',
-      endDate: null,
+      ...aiSolutionsEngagement,
       achievements: [
-        'Work directly with leadership and engineering management of a client in the events industry to identify business challenges where AI can help',
-        'Design and build AI-powered applications, internal tools and workflows',
-        'Turn business requirements into working prototypes and MVPs, presented in regular demos to decide what to develop further',
-        'Own the technical approach end to end, implementing solutions myself with AI tools and software engineering',
-        'Help shape the direction of the client\'s AI initiatives together with leadership and engineering',
+        'Work directly with the management, IT manager and head of engineering of a company in the events and ticketing industry',
+        'Analyze how the business operates and identify problems that AI can help with',
+        'Choose the technical approach, design the solution and implement it myself with AI tools and agents',
+        'Build AI-based applications, internal tools and workflows as prototypes and MVPs',
+        'Present progress in regular demos, collect feedback and help decide which ideas to develop further',
       ],
     },
     {
-      ...defaultCV.experience[0],
+      ...fru,
       achievements: [
-        'Built and delivered frontend applications for a travel platform using Vue 3 and Nuxt',
-        'Worked on migrating legacy applications to Nuxt, and established coding standards, linting, and review practices across the team',
-        'Introduced AI-assisted workflows (Claude Code) and internal tooling for code review, refactoring, and documentation',
-        'Worked with product and business stakeholders on technical decisions',
+        'Rewrote a roughly 12-year-old legacy frontend in Vue 3 and Nuxt SSR, using AI agents for code analysis and parts of the migration',
+        'Led frontend development of a new booking management platform that replaced several manual customer care processes',
+        'Introduced Claude Code to the team and built reusable tooling for code review, refactoring and documentation',
+        'Used AI agents every day for repository analysis and implementation work',
+        'Worked with product owners, the CTO and the COO on technical and product decisions',
       ],
     },
-    {
-      ...defaultCV.experience[1],
-      achievements: [
-        'Built frontend applications for international clients across several stacks',
-        'Used AI-assisted engineering and automation to cut repetitive work on client projects',
-        'Advised startups on technical direction, including a healthcare patient-monitoring product',
-      ],
-    },
-    defaultCV.experience[2],
-    defaultCV.experience[3],
-    defaultCV.experience[4],
-    defaultCV.experience[5],
-    defaultCV.experience[6],
-    defaultCV.experience[7],
-    defaultCV.experience[8],
+    independentConsulting,
+    tenTenData,
+    docplanner,
+    bonnier,
+    dawanda,
+    codersLabDeveloper,
+    codersLabRecruiter,
+    kienbaum,
   ],
-
-  projectsTitle: 'Featured Project',
-  projects: aiEnablement.projects,
 
   skillGroups: [
     {
       id: 1,
-      category: 'AI & LLMs',
+      category: 'AI Tooling',
       items: [
-        'AI Solution Design',
-        'LLM Workflows',
-        'Prompt Engineering',
         'Claude Code',
-        'AI Coding Assistants',
-        'AI-assisted Code Review',
+        'AI Coding Agents',
       ],
     },
     {
       id: 2,
-      category: 'Product & Business',
-      items: [
-        'Business Problem Discovery',
-        'Prototyping & MVPs',
-        'Stakeholder Collaboration',
-        'Requirements Analysis',
-      ],
-    },
-    {
-      id: 3,
       category: 'Languages',
       items: [
         'TypeScript',
@@ -110,46 +92,34 @@ export default {
       ],
     },
     {
-      id: 4,
+      id: 3,
       category: 'Frontend',
       items: [
         'Vue 3',
         'Nuxt',
         'React',
+        'Angular',
         'Pinia',
-        'SCSS',
+      ],
+    },
+    {
+      id: 4,
+      category: 'Backend & APIs',
+      items: [
+        'Node.js',
+        'REST API',
+        'GraphQL',
+        'WebSockets',
       ],
     },
     {
       id: 5,
-      category: 'Architecture',
-      items: [
-        'Software Architecture',
-        'Frontend Architecture',
-        'Migration Strategy',
-        'Long-term Maintainability',
-      ],
-    },
-    {
-      id: 6,
       category: 'Tooling',
       items: [
-        'Node.js',
         'Git',
-        'CI/CD',
         'Docker',
+        'CI/CD',
         'Vite',
-        'REST API',
-        'GraphQL',
-      ],
-    },
-    {
-      id: 7,
-      category: 'Automation',
-      items: [
-        'Workflow Automation',
-        'Engineering Automation',
-        'Repository Analysis',
       ],
     },
   ],
