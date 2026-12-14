@@ -33,7 +33,6 @@ export default {
     'AI Engineering',
     'AI Application Development',
     'AI-assisted Software Development',
-    'LLM Workflows',
     'AI Agents',
     'Business Analysis',
     'Prototyping & MVPs',

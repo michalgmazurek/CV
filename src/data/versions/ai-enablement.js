@@ -157,13 +157,12 @@ export default {
     },
     {
       id: 5,
-      category: 'AI & LLMs',
+      category: 'AI Tooling',
       items: [
         'Claude Code',
         'AI Coding Assistants',
         'Prompt Engineering',
         'AI-assisted Code Review',
-        'LLM Workflows',
       ],
     },
     {

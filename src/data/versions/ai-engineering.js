@@ -26,7 +26,7 @@ export default {
 
   summaryTitle: 'Professional Summary',
   summary:
-    'Senior Frontend Engineer with nearly ten years of experience building and modernizing web applications with Vue, Nuxt and TypeScript. My main areas are software architecture, developer experience and AI-assisted engineering. I use Claude Code for repository analysis, code review, documentation and everyday work. I make architecture decisions, set engineering standards and build tooling that helps the team deliver faster.',
+    'Software engineer with nearly ten years of commercial experience. Most of my career has been spent building and modernizing web applications with TypeScript, Vue and Nuxt, working with product companies and international clients. In recent years, I\'ve also been using AI tools extensively in my engineering work. This has gradually become a bigger part of what I do. Today, I work directly with company leadership to identify problems where AI can make a real difference, then design and build solutions myself, from initial prototypes to working MVPs. I take ownership of the process from understanding the business need to delivering working software. I choose the technical approach, write the code and share early versions to get feedback and validate whether we\'re solving the right problem.',
 
   coreCompetencies: [
     'Frontend Architecture',
