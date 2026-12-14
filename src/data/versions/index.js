@@ -1,5 +1,6 @@
 import aiEnablement from './ai-enablement';
 import aiEngineering from './ai-engineering';
+import aiSolutions from './ai-solutions';
 import defaultCV from './default';
 import frontendArchitect from './frontend-architect';
 import frontendPlatform from './frontend-platform';
@@ -8,6 +9,7 @@ import softwareEngineer from './software-engineer';
 import vueFocused from './vue-focused';
 
 export const CV_VERSIONS = [
+  aiSolutions,
   softwareEngineer,
   defaultCV,
   aiEnablement,
@@ -18,4 +20,4 @@ export const CV_VERSIONS = [
   frontendArchitect,
 ];
 
-export const DEFAULT_VERSION_ID = 'software-engineer';
+export const DEFAULT_VERSION_ID = 'ai-solutions';

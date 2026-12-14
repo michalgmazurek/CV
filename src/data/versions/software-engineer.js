@@ -48,7 +48,7 @@ export default {
       employmentType: 'Full-time',
       location: 'Remote',
       startDate: '2024-02',
-      endDate: null,
+      endDate: '2026-08',
       stack: [
         'Vue 3',
         'Nuxt',

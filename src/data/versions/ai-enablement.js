@@ -47,7 +47,7 @@ export default {
     {
       ...defaultCV.experience[0],
       achievements: [
-        'Build and deliver frontend applications for a travel platform using Vue 3 and Nuxt',
+        'Built and delivered frontend applications for a travel platform using Vue 3 and Nuxt',
         'Worked on migrating legacy applications to Nuxt, and established coding standards, linting, and review practices across the team',
         'Introduced AI-assisted workflows (Claude Code) and internal tooling for code review, refactoring, and documentation',
         'Worked with product and business stakeholders on technical decisions, and wrote the onboarding documentation new engineers use',

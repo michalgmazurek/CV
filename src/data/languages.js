@@ -5,7 +5,7 @@ export const LANGUAGES = [
   },
   {
     id: 2,
-    text: 'English (C1)',
+    text: 'English (C2)',
   },
   {
     id: 1,
